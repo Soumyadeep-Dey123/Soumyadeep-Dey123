@@ -1,4 +1,4 @@
-# Soumyadeep Dey — I build small things for my own terminal and my own machine
+# Soumyadeep Dey — product engineer
 
 ```
  ██╗  ██╗ ██████╗ ██╗    soumyadeep@dev
